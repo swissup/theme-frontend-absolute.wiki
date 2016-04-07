@@ -1,0 +1,85 @@
+# Installation
+### Setting Up
+* Disable Magento default **WYSIWYG** editor
+
+### Add homepage content
+
+```html
+<div class="homepage-slider" >
+    <div data-mage-init='{"slick": {"slidesToShow": 1, "slidesToScroll": 1, "dots": true, "autoplay": true, "variableWidth": true}}'>
+        <div style="margin-right: 10px"><img src="{{view url="images/slider/slide1.jpg"}}" alt=""/></div>
+        <div style="margin-right: 10px"><img src="{{view url="images/slider/slide2.jpg"}}" alt=""/></div>
+        <div style="margin-right: 10px"><img src="{{view url="images/slider/slide3.jpg"}}" alt=""/></div>
+    </div>
+</div>
+<p>{{widget type="Magento\Catalog\Block\Product\Widget\NewWidget" display_type="new_products" products_count="8" template="product/widget/new/content/new_grid.phtml"}}</p>
+```
+
+### Add static blocks
+Block **Slogan**
+
+* id: `slogan`
+* content: 
+```html
+<div class="slogan" >
+    <img src="{{media url="wysiwyg/slogan.gif"}}" alt="" />
+</div>
+```
+
+Block **Footer Contacts**
+* id: `footer_contacts`
+* content: 
+```
+Company Name | USA, NY, Street Address | Phone: 1-800-000-0000
+```
+
+Block **Footer Additional**
+* id: `footer_additional`
+* content: 
+```html
+<div class="footer-additional">
+    <div class="footer-contacts" >{{widget type="Magento\Cms\Block\Widget\Block" template="widget/static_block/default.phtml" block_id="footer_contacts"}}</div>
+</div>
+```
+
+Block **Footer Links**
+* id: `footer_links_block`
+* content: 
+```html
+<div class="box informational">
+    <ul>
+        <li>
+            <h4>About us</h4>
+            <ul>
+                <li><a href="{{store direct_url="about"}}">About Us</a></li>
+                <li><a href="{{store direct_url="our-company"}}">Our company</a></li>
+                <li><a href="{{store direct_url="catalog/seo_sitemap/category"}}">Sitemap</a></li>
+            </ul>
+        </li>
+        <li>
+            <h4>Customer information</h4>
+            <ul>
+                <li><a href="{{store direct_url="contacts"}}">Contact Us</a></li>
+                <li><a href="{{store direct_url="price-matching"}}">Price matching</a></li>
+                <li><a href="{{store direct_url="testimonials"}}">Testimonials</a></li>
+            </ul>
+        </li>
+        <li>
+            <h4>Security &amp; privacy</h4>
+            <ul>
+                <li><a href="{{store direct_url="privacy"}}">Privacy Policy</a></li>
+                <li><a href="{{store direct_url="safe-shopping"}}">Safe &amp; secure shopping</a></li>
+                <li><a href="{{store direct_url="terms"}}">Terms &amp; conditions</a></li>
+            </ul>
+        </li>
+        <li class="last">
+            <h4>Shipping &amp; returns</h4>
+            <ul>
+                <li><a href="{{store direct_url="delivery"}}">Delivery information</a></li>
+                <li><a href="{{store direct_url="guarantees"}}">Satisfaction guarantee</a></li>
+                <li><a href="{{store direct_url="returns"}}">Returns policy</a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+```
