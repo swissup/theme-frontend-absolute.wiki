@@ -24,7 +24,7 @@ Block **Slogan**
 * content: 
 ```html
 <div class="slogan" >
-    <img src="{{media url="wysiwyg/slogan.gif"}}" alt="" />
+    <img src="{{view url="images/slogan.gif"}}" alt="" />
 </div>
 ```
 
