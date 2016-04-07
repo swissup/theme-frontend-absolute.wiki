@@ -4,7 +4,7 @@
 
 ### Add homepage content
 * Go to `Content > Pages` and press `Add New Page`
-* On `Design` tab select '2 columns with right bar' in `Layout`
+* On `Design` tab select `2 columns with right bar` in `Layout` dropdown
 * On `Content` tab place following code in `Content` field:
 ```html
 <div class="homepage-slider" >
