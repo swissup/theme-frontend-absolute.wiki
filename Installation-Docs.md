@@ -41,6 +41,8 @@ Block **Footer Additional**
 ```html
 <div class="footer-additional">
     <div class="footer-contacts" >{{widget type="Magento\Cms\Block\Widget\Block" template="widget/static_block/default.phtml" block_id="footer_contacts"}}</div>
+    <div class="footer-payments" >{{widget type="Magento\Cms\Block\Widget\Block" template="widget/static_block/default.phtml" block_id="footer_payments"}}</div>
+</div>
 </div>
 ```
 
@@ -84,4 +86,15 @@ Block **Footer Links**
         </li>
     </ul>
 </div>
+```
+Block **Footer Payments**
+* id: `footer_payments`
+* content: 
+```html
+<ul class="footer-payments" >
+    <li><img src="{{view url="images/payments/amex.svg"}}" alt=""></li>
+    <li><img src="{{view url="images/payments/visa.svg"}}" alt=""></li>
+    <li><img src="{{view url="images/payments/maestro.svg"}}" alt=""></li>
+    <li><img src="{{view url="images/payments/mastercard.svg"}}" alt=""></li>
+</ul>
 ```
