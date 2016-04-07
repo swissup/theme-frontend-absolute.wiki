@@ -3,7 +3,9 @@
 * Disable Magento default **WYSIWYG** editor
 
 ### Add homepage content
-
+* Go to `Content > Pages` and press `Add New Page`
+* On `Design` tab select '2 columns with right bar' in `Layout`
+* On `Content` tab place following code in `Content` field:
 ```html
 <div class="homepage-slider" >
     <div data-mage-init='{"slick": {"slidesToShow": 1, "slidesToScroll": 1, "dots": true, "autoplay": true, "variableWidth": true}}'>
