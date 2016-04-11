@@ -97,3 +97,16 @@ Block **Footer Payments**
     <li><img src="{{view url="images/payments/mastercard.svg"}}" alt=""></li>
 </ul>
 ```
+Block **Homepage Callouts**
+* id: `homepage_callout`
+* content: 
+```html
+<div class="home-callouts">
+    <div class="callout callout1">
+        <img src="{{view url="images/callout1.png"}}" alt="" />
+    </div>
+    <div class="callout callout2">
+        <img src="{{view url="images/callout2.png"}}" alt="" />
+    </div>
+</div> 
+```
