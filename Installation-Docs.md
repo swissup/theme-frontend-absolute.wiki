@@ -120,3 +120,30 @@ Block **Homepage Callouts**
     </div>
 </div> 
 ```
+
+Block **Featured Products**
+
+##### Create `featured` product attribute: 
+
+- Go to `Stores > Attributes > Product` and press `Add New Attribute`
+- Set `Default label` to `Featured` and `Catalog Input Type for Store Owner` to `Yes/No`
+- Press `Save Attribute` button
+- Go to `Stores > Attributes > Attribute Sets`
+- Select your attribute set
+- Drag `featured` attribute from `Unassigned Attributes` to `Product Details` group
+- Press `Save` button
+- Now you can go to `Products > Catalog` and set `Featured` to `Yes` for products you need
+
+##### Create static block
+
+- Go to `Content > Elements > Blocks` and press `Add New Block`
+- Set 
+ - Block Title : Featured Products
+ - Identifier : featured
+ - Content : 
+
+```txt
+{{widget type="Magento\CatalogWidget\Block\Product\ProductsList" title="Featured Products" products_count="10" template="product/widget/content/grid.phtml" conditions_encoded="a:1:[i:1;a:4:[s:4:`type`;s:50:`Magento|CatalogWidget|Model|Rule|Condition|Combine`;s:10:`aggregator`;s:3:`all`;s:5:`value`;s:1:`1`;s:9:`new_child`;s:0:``;]]"}}
+```
+
+- Press `Save Block` button.
