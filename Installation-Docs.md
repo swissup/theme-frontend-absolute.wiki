@@ -14,6 +14,13 @@
         </arguments>
     </block>
 </referenceContainer>
+<referenceContainer name="page.bottom">
+    <block class="Magento\Cms\Block\Block" name="featured">
+        <arguments>
+            <argument name="block_id" xsi:type="string">featured</argument>
+        </arguments>
+    </block>
+</referenceContainer>
 ```
 * On `Content` tab place following code in `Content` field:
 ```html
