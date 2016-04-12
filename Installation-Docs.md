@@ -5,6 +5,16 @@
 ### Add homepage content
 * Go to `Content > Pages` and press `Add New Page`
 * On `Design` tab select `2 columns with right bar` in `Layout` dropdown
+* In **Layout Update XML** add following content:
+```xml
+<referenceContainer name="sidebar.additional">
+    <block class="Magento\Cms\Block\Block" name="homepage_callout" before="-">
+        <arguments>
+            <argument name="block_id" xsi:type="string">homepage_callout</argument>
+        </arguments>
+    </block>
+</referenceContainer>
+```
 * On `Content` tab place following code in `Content` field:
 ```html
 <div class="homepage-slider" >
