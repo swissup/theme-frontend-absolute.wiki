@@ -5,7 +5,7 @@
 ### Add homepage content
 * Go to `Content > Pages` and press `Add New Page`
 * On `Design` tab select `2 columns with right bar` in `Layout` dropdown
-* In **Layout Update XML** add following content:
+* In `Layout Update XML` add following content:
 ```xml
 <referenceContainer name="sidebar.additional">
     <block class="Magento\Cms\Block\Block" name="homepage_callout" before="-">
