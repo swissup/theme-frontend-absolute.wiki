@@ -8,6 +8,7 @@
 * In **Layout Update XML** add following content:
 ```xml
 <referenceContainer name="sidebar.additional">
+    <block class="Magento\Newsletter\Block\Subscribe" name="form.subscribe" as="subscribe" after="homepage_callout" template="subscribe_right.phtml"/>
     <block class="Magento\Cms\Block\Block" name="homepage_callout" before="-">
         <arguments>
             <argument name="block_id" xsi:type="string">homepage_callout</argument>
