@@ -1,6 +1,6 @@
 # Installation
 ### Setting Up
-* Disable Magento default **WYSIWYG** editor
+* Disable Magento default `WYSIWYG` editor
 
 ### Add homepage content
 * Go to `Content > Pages` and press `Add New Page`
