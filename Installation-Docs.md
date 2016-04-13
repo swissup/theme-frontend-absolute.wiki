@@ -25,7 +25,7 @@
 * On `Content` tab place following code in `Content` field:
 ```html
 <div class="homepage-slider" >
-    <div data-mage-init='{"slick": {"slidesToShow": 1, "slidesToScroll": 1, "dots": true, "autoplay": true, "variableWidth": true}}'>
+    <div data-mage-init='{"slick": {"slidesToShow": 1, "slidesToScroll": 1, "dots": true, "autoplay": true}}'>
         <div style="margin-right: 10px"><img src="{{view url="images/slider/slide1.jpg"}}" alt=""/></div>
         <div style="margin-right: 10px"><img src="{{view url="images/slider/slide2.jpg"}}" alt=""/></div>
         <div style="margin-right: 10px"><img src="{{view url="images/slider/slide3.jpg"}}" alt=""/></div>
